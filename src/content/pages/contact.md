@@ -1,14 +1,17 @@
 ---
-title: Get in touch
+title: Contacto
 seo:
-  title: Contact
-  description: Get in touch through email or social media! Let me know how I can help.
+  title: Contacto
+  description: Escríbeme por correo, LinkedIn o GitHub. Hablemos de datos, avicultura o del proyecto que tengas en mente.
 ---
 
-Thank you for reaching out! Whether you have a question, a suggestion, or just want to share your thoughts, I'm all ears. Feel free to get in touch through any of the methods below:
+¿Tienes una pregunta, una idea o un proyecto donde los datos puedan ayudar? Me encantaría leerte. Puedes encontrarme por cualquiera de estos medios:
 
-_Email:_
-Feel free to drop me an email at [estrada0788@hotmail.com](mailto:example@example.com), and I'll do my best to respond as soon as possible.
+_Correo:_
+Escríbeme a [estrada0788@gmail.com](mailto:estrada0788@gmail.com) y te respondo tan pronto pueda.
 
-_Social Media:_
-Connect with me on social media as well. Find me on [LinkedIn](https://www.linkedin.com/in/andres-felipe-estrada/).
+_LinkedIn:_
+Conectemos en [LinkedIn](https://www.linkedin.com/in/andres-felipe-estrada/).
+
+_GitHub:_
+Mi código y mis proyectos viven en [GitHub](https://github.com/AndresTheAnalyst).

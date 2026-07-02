@@ -39,21 +39,21 @@ export type SiteConfig = {
 };
 
 const siteConfig: SiteConfig = {
-    website: 'https://example.com',
+    website: 'https://andrestheanalyst.github.io',
     title: 'AndresTheAnalyst',
-    subtitle: 'I’m Andres. I’m a Zootechnician turned Data Analyst, curious about how data can make life, work, and the world a little smarter and more sustainable.',
-    description: 'Astro.js and Tailwind CSS theme for blog and portfolio by justgoodui.com',
+    subtitle: 'Soy Andrés: zootecnista convertido en analista de datos, curioso por cómo los datos pueden hacer la vida, el trabajo y el mundo un poco más inteligentes y sostenibles.',
+    description: 'Blog personal de Andrés Estrada, zootecnista colombiano convertido en analista de datos. Escribo sobre datos, avicultura y mi cambio de carrera desde Francia.',
     image: {
-        src: '/dante-preview.jpg',
-        alt: 'Dante - Astro.js and Tailwind CSS theme'
+        src: '/port.jpg',
+        alt: 'Andrés Estrada, analista de datos, sonriendo con una taza de café'
     },
     headerNavLinks: [
         {
-            text: 'Home',
+            text: 'Inicio',
             href: '/'
         },
         {
-            text: 'Projects',
+            text: 'Proyectos',
             href: '/projects'
         },
         {
@@ -61,24 +61,19 @@ const siteConfig: SiteConfig = {
             href: '/blog'
         },
         {
-            text: 'Github',
+            text: 'GitHub',
             href: 'https://github.com/AndresTheAnalyst'
         }
     ],
     footerNavLinks: [
         {
-            text: 'About',
+            text: 'Sobre mí',
             href: '/about'
         },
         {
-            text: 'Contact',
+            text: 'Contacto',
             href: '/contact'
-        },
-        {
-            text: 'Terms',
-            href: '/terms'
-        },
-
+        }
     ],
     socialLinks: [
 
@@ -88,23 +83,18 @@ const siteConfig: SiteConfig = {
         }
     ],
     hero: {
-        title: 'Hi friends! Welcome to my online space where I share what I’m learning and creating!',
-        text: "I’m **Andres**, a Data Analyst and Zootechnician with a specialization in Poultry Science and Nutrition. I’ve spent over 9 years working in the field, and now I apply the knowledge I’ve gained to analyze data for companies in the agricultural and livestock sectors. My approach combines curiosity, practical experience, and a focus on actionable insights to help businesses make smarter, data-driven decisions. I have a deep appreciation for quality analysis, meaningful patterns, and using data to solve real-world problems. Feel free to check out some of my projects in <a href='https://github.com/AndresTheAnalyst?tab=repositories'>GitHub</a>.",
+        title: '¡Hola! Bienvenido a mi espacio, donde comparto lo que aprendo y lo que construyo.',
+        text: "Soy **Andrés**, analista de datos y zootecnista especializado en avicultura y nutrición. Pasé más de 9 años trabajando en el campo y hoy aplico todo ese conocimiento para analizar datos de empresas del sector agropecuario. Mi enfoque combina curiosidad, experiencia práctica y hallazgos accionables, para ayudar a tomar decisiones más inteligentes basadas en datos. Me apasionan el análisis bien hecho, los patrones con significado y usar los datos para resolver problemas reales. Puedes ver algunos de mis proyectos en <a href='https://github.com/AndresTheAnalyst?tab=repositories'>GitHub</a>.",
         image: {
             src: '/port.jpg',
-            alt: 'A person sitting at a desk in front of a computer'
+            alt: 'Andrés sonriendo con una taza de café en la mano'
         },
         actions: [
             {
-                text: 'Get in Touch',
+                text: 'Hablemos',
                 href: '/contact'
             }
         ]
-    },
-    subscribe: {
-        title: 'Subscribe to Andres Newsletter',
-        text: 'One update per week. All the latest posts directly in your inbox.',
-        formUrl: '#'
     },
     postsPerPage: 8,
     projectsPerPage: 8

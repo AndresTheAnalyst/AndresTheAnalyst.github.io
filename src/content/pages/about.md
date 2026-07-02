@@ -1,45 +1,44 @@
 ---
-title: About
+title: Sobre mí
 seo:
-  title: About Me
-  description: Learn more about the person behind the website and embark on a journey of inspiration and shared experiences.
+  title: Sobre mí
+  description: Soy Andrés Estrada, zootecnista colombiano convertido en analista de datos, viviendo cerca de los Alpes franceses.
   image:
     src: '/po.jpg'
-    alt: A person sitting 
+    alt: Andrés sonriendo con su perro en brazos
 ---
 
-![Alt text for image](/po.jpg)
+![Andrés con su perro](/po.jpg)
 
-## Andres Estrada – Data Analyst based in France
+## Andrés Estrada – Analista de datos en Francia
 
-**Greetings!** I’m Andres Estrada, a [Colombian](https://en.wikipedia.org/wiki/Colombia)-born Data Analyst currently living near the beautiful [French Alps](https://en.wikipedia.org/wiki/French_Alps). I’m a proactive individual with a strong ability to learn and an ongoing drive to develop new skills. My passion lies in transforming data into meaningful insights that guide strategic and informed decision-making.
+**¡Hola!** Soy Andrés Estrada, analista de datos nacido en [Colombia](https://es.wikipedia.org/wiki/Colombia) y viviendo actualmente cerca de los hermosos [Alpes franceses](https://es.wikipedia.org/wiki/Alpes_franceses). Soy una persona proactiva, con mucha facilidad para aprender y unas ganas constantes de desarrollar nuevas habilidades. Mi pasión es transformar datos en hallazgos con significado, que guíen decisiones estratégicas e informadas.
 
-## Skills and Expertise
+## Habilidades y experiencia
 
-I specialize in data collection, interpretation, and visualization, using data-driven methods to uncover patterns, optimize performance, and support business growth. My toolkit includes tools and technologies such as **Python**, **SQL**, **Pandas**, **Matplotlib**, **Seaborn**, and **Tableau**, which I use to turn complex datasets into clear, actionable results.
+Me especializo en la recolección, interpretación y visualización de datos, usando métodos basados en evidencia para descubrir patrones, optimizar el desempeño y apoyar el crecimiento de los negocios. Mi caja de herramientas incluye **Python**, **SQL**, **Pandas**, **Matplotlib**, **Seaborn** y **Tableau**, con las que convierto conjuntos de datos complejos en resultados claros y accionables.
 
-Before transitioning into Data Analytics, I spent seven years as a poultry producer, managing daily operations, optimizing production processes, and analyzing performance metrics. This experience gave me a deep understanding of operational data, efficiency, and the power of digital tools in improving productivity.
+Antes de pasarme al análisis de datos, fui productor avícola durante siete años: manejé la operación diaria de mi granja, optimicé procesos de producción y analicé métricas de desempeño todos los días. Esa experiencia me dio un entendimiento profundo de los datos operativos, de la eficiencia y del poder de las herramientas digitales para mejorar la productividad.
 
-## Analytical Thinking and Problem-Solving
+## Pensamiento analítico y resolución de problemas
 
-I thrive on solving complex challenges by combining analytical thinking with practical experience. Whether it’s exploring data trends, improving processes, or building dashboards, I approach every project with curiosity, precision, and a commitment to creating real value.
+Disfruto resolver retos complejos combinando pensamiento analítico con experiencia práctica. Ya sea explorando tendencias en los datos, mejorando procesos o construyendo dashboards, abordo cada proyecto con curiosidad, precisión y el compromiso de crear valor real.
 
-## Global Perspective, Local Insight
+## Perspectiva global, mirada local
 
-Living in France has broadened my perspective on how data shapes industries across different regions. My Colombian roots have taught me adaptability and resilience, while my international experience helps me approach analysis with both cultural sensitivity and global awareness.
+Vivir en Francia ha ampliado mi perspectiva sobre cómo los datos transforman las industrias en distintas regiones del mundo. Mis raíces colombianas me enseñaron adaptabilidad y resiliencia, y mi experiencia internacional me permite analizar con sensibilidad cultural y visión global.
 
-## Continuous Growth
+## Crecimiento continuo
 
-The ever-evolving nature of Data Analytics inspires me to keep learning. I’m constantly exploring new tools, techniques, and technologies that enhance data storytelling and decision-making capabilities. My goal is to stay ahead of the curve and continue growing as a professional in the data field.
+La naturaleza cambiante del análisis de datos me inspira a seguir aprendiendo. Exploro constantemente nuevas herramientas, técnicas y tecnologías que mejoren la narración con datos y la toma de decisiones. Mi meta es mantenerme vigente y seguir creciendo como profesional del mundo de los datos.
 
-## Collaboration and Communication
+## Colaboración y comunicación
 
-I believe that data becomes truly powerful when shared effectively. I enjoy collaborating with teams, communicating findings clearly, and turning insights into strategies that drive measurable impact.
+Creo que los datos se vuelven realmente poderosos cuando se comparten bien. Disfruto colaborar en equipo, comunicar hallazgos con claridad y convertir los análisis en estrategias con impacto medible.
 
-## Get in Touch
+## Hablemos
 
-Are you looking to uncover insights hidden in your data or optimize performance through analytics?
-I’d love to connect and collaborate on projects that make a difference.
+¿Buscas descubrir lo que esconden tus datos u optimizar el desempeño de tu negocio con analítica?
+Me encantaría conectar y colaborar en proyectos que marquen la diferencia.
 
-
-_Let’s turn data into decisions — and ideas into results!_
+_Convirtamos los datos en decisiones — y las ideas en resultados._
