@@ -3,7 +3,7 @@ import { marked } from 'marked';
 import siteConfig from '../data/site-config';
 import Button from './Button.astro';
 import { useTranslations } from '../i18n/ui';
-import { DEFAULT_LOCALE, type Locale } from '../i18n/utils';
+import { DEFAULT_LOCALE, localizedPath, type Locale } from '../i18n/utils';
 
 const locale = (Astro.currentLocale ?? DEFAULT_LOCALE) as Locale;
 const t = useTranslations(locale);
@@ -33,8 +33,22 @@ const hero = siteConfig.hero;
             </section>
         )
     ) : (
-        <section class="w-full flex flex-col gap-8 mb-16 sm:mb-24">
-            <p class="max-w-none prose sm:prose-lg">{t.subtitle}</p>
-        </section>
+        (t.hero?.title || hero?.image?.src || t.hero?.text || t.hero?.cta) && (
+            <section class="w-full flex flex-col gap-8 mb-16 sm:mb-24">
+                {t.hero?.title && <h1 class="text-3xl leading-tight font-serif font-medium sm:text-5xl sm:leading-tight">{t.hero.title}</h1>}
+                {hero?.image?.src && (
+                    <figure>
+                        <img class="w-full" src={hero.image.src} loading="lazy" decoding="async" alt={t.hero?.imageAlt || hero.image.alt || ''} />
+                        {hero.image.caption && <figcaption class="mt-1.5 text-xs sm:text-sm">{hero.image.caption}</figcaption>}
+                    </figure>
+                )}
+                {t.hero?.text && <div class="max-w-none prose sm:prose-lg" set:html={marked.parse(t.hero.text)} />}
+                {t.hero?.cta && (
+                    <div class="flex flex-wrap gap-4">
+                        <Button href={localizedPath('/contact', locale)}>{t.hero.cta}</Button>
+                    </div>
+                )}
+            </section>
+        )
     )
 }
