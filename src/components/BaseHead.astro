@@ -79,3 +79,37 @@ function formatCanonicalURL(url: string | URL) {
 <meta property="twitter:description" content={description} />
 {resolvedImage?.src && <meta property="twitter:image" content={resolvedImage.src} />}
 {resolvedImage?.alt && <meta name="twitter:image:alt" content={resolvedImage?.alt} />}
+
+<!-- Analítica: GoatCounter (privacy-friendly, sin cookies, sin banner GDPR).
+     El sitio usa <ClientRouter /> (View Transitions), por eso contamos en cada
+     astro:page-load con no_onload, para registrar TODAS las páginas sin duplicar. -->
+<script
+    is:inline
+    data-goatcounter="https://andrestheanalyst.goatcounter.com/count"
+    data-goatcounter-settings='{"no_onload": true}'
+    async
+    src="//gc.zgo.at/count.v4.js"
+    integrity="sha384-nRw6qfbWyJha9LhsOtSb2YJDyZdKvvCFh0fJYlkquSFjUxp9FVNugbfy8q1jdxI+"
+    crossorigin="anonymous"></script>
+<script is:inline>
+    (function () {
+        function gcCount() {
+            if (window.goatcounter && window.goatcounter.count) {
+                window.goatcounter.count({ path: location.pathname + location.search });
+                return true;
+            }
+            return false;
+        }
+        if (!window.__gcBound) {
+            window.__gcBound = true;
+            document.addEventListener('astro:page-load', function () {
+                // count.js es async; si aún no cargó, reintentar un momento.
+                if (gcCount()) return;
+                var tries = 0;
+                var iv = setInterval(function () {
+                    if (gcCount() || ++tries > 20) clearInterval(iv);
+                }, 100);
+            });
+        }
+    })();
+</script>
