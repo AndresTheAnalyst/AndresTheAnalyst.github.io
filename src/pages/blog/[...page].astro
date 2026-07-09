@@ -7,9 +7,11 @@ import PostPreview from '../../components/PostPreview.astro';
 import Subscribe from '../../components/Subscribe.astro';
 import siteConfig from '../../data/site-config';
 import { sortItemsByDateDesc } from '../../utils/data-utils';
+import { entriesForLocale } from '../../i18n/utils';
 
 export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
-    const posts = (await getCollection('blog')).sort(sortItemsByDateDesc);
+    const all = (await getCollection('blog')).sort(sortItemsByDateDesc);
+    const posts = entriesForLocale(all, 'es').map((x) => x.entry);
     return paginate(posts, { pageSize: siteConfig.postsPerPage || 4 });
 }
 

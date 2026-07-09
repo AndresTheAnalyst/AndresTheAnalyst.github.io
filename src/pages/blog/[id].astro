@@ -7,12 +7,14 @@ import PostPreview from '../../components/PostPreview.astro';
 import Subscribe from '../../components/Subscribe.astro';
 import { sortItemsByDateDesc } from '../../utils/data-utils';
 import { slugify } from '../../utils/common-utils';
+import { getLangAndKey } from '../../i18n/utils';
 
 export async function getStaticPaths() {
-    const posts = (await getCollection('blog')).sort(sortItemsByDateDesc);
+    const all = (await getCollection('blog')).sort(sortItemsByDateDesc);
+    const posts = all.filter((p) => getLangAndKey(p.id).lang === 'es');
     const postCount = posts.length;
     return posts.map((post, index) => ({
-        params: { id: post.id },
+        params: { id: getLangAndKey(post.id).key },
         props: {
             post,
             prevPost: index + 1 !== postCount ? posts[index + 1] : null,

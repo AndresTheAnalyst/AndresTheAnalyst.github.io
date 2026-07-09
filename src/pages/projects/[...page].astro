@@ -6,9 +6,11 @@ import Pagination from '../../components/Pagination.astro';
 import ProjectPreview from '../../components/ProjectPreview.astro';
 import siteConfig from '../../data/site-config';
 import { sortItemsByDateDesc } from '../../utils/data-utils';
+import { entriesForLocale } from '../../i18n/utils';
 
 export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
-    const projects = (await getCollection('projects')).sort(sortItemsByDateDesc);
+    const all = (await getCollection('projects')).sort(sortItemsByDateDesc);
+    const projects = entriesForLocale(all, 'es').map((x) => x.entry);
     return paginate(projects, { pageSize: siteConfig.projectsPerPage || 6 });
 }
 
