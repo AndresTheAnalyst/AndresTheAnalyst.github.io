@@ -1,0 +1,9 @@
+---
+import { useTranslations } from '../i18n/ui';
+import type { Locale } from '../i18n/utils';
+const locale = (Astro.currentLocale ?? 'es') as Locale;
+const t = useTranslations(locale);
+---
+<div class="mb-8 rounded-md border border-dashed border-main px-4 py-3 text-sm" role="note">
+    {t.notice}
+</div>

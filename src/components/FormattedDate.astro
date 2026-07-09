@@ -1,15 +1,11 @@
 ---
+import { useTranslations } from '../i18n/ui';
+import type { Locale } from '../i18n/utils';
 type Props = { date: Date };
-
 const { date } = Astro.props;
+const locale = (Astro.currentLocale ?? 'es') as Locale;
+const t = useTranslations(locale);
 ---
-
 <time datetime={date.toISOString()}>
-    {
-        date.toLocaleDateString('en-us', {
-            year: 'numeric',
-            month: 'long',
-            day: 'numeric'
-        })
-    }
+    {date.toLocaleDateString(t.dateLocale, { year: 'numeric', month: 'long', day: 'numeric' })}
 </time>

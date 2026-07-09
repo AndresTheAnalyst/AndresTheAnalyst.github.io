@@ -1,0 +1,55 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Button from '../../components/Button.astro';
+import PostPreview from '../../components/PostPreview.astro';
+import ProjectPreview from '../../components/ProjectPreview.astro';
+import siteConfig from '../../data/site-config';
+import { sortItemsByDateDesc } from '../../utils/data-utils';
+import { entriesForLocale, localizedPath, type Locale } from '../../i18n/utils';
+import { useTranslations } from '../../i18n/ui';
+
+export async function getStaticPaths() {
+    return [{ params: { lang: 'en' } }, { params: { lang: 'fr' } }];
+}
+
+const locale = (Astro.currentLocale ?? 'es') as Locale;
+const t = useTranslations(locale);
+
+const allPosts = (await getCollection('blog')).sort(sortItemsByDateDesc);
+const posts = entriesForLocale(allPosts, locale).map((x) => x.entry);
+const featuredPosts = posts.filter(({ data }) => data.isFeatured);
+
+const allProjects = (await getCollection('projects')).sort(sortItemsByDateDesc);
+const projects = entriesForLocale(allProjects, locale).map((x) => x.entry);
+const featuredProjects = projects.filter(({ data }) => data.isFeatured);
+---
+
+<BaseLayout description={siteConfig.description} image={siteConfig.image}>
+    {
+        featuredProjects?.length > 0 && (
+            <div class="mb-16 sm:mb-24">
+                <h2 class="mb-12 text-xl font-serif italic sm:mb-16 sm:text-2xl">{t.projectsHeading}</h2>
+                {featuredProjects.map((project) => (
+                    <ProjectPreview project={project} class="mb-10 sm:mb-12" headingLevel="h3" />
+                ))}
+                <div class="mt-12 sm:mt-16">
+                    <Button href={localizedPath('/projects', locale)}>{t.viewAllProjects}</Button>
+                </div>
+            </div>
+        )
+    }
+    {
+        featuredPosts?.length > 0 && (
+            <div class="mb-16 sm:mb-24">
+                <h2 class="mb-12 text-xl font-serif italic sm:mb-16 sm:text-2xl">{t.writingHeading}</h2>
+                {featuredPosts.map((post) => (
+                    <PostPreview post={post} class="mb-10 sm:mb-12" headingLevel="h3" />
+                ))}
+                <div class="mt-12 sm:mt-16">
+                    <Button href={localizedPath('/blog', locale)}>{t.viewAllPosts}</Button>
+                </div>
+            </div>
+        )
+    }
+</BaseLayout>

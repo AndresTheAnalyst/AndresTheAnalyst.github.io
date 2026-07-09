@@ -1,15 +1,15 @@
 ---
 import { type CollectionEntry, getCollection, render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getLangAndKey } from '../i18n/utils';
 
 export async function getStaticPaths() {
-    const pages = await getCollection('pages');
-    return pages.map((page) => {
-        return {
-            params: { id: page.id },
-            props: { page }
-        };
-    });
+    const all = await getCollection('pages');
+    const pages = all.filter((p) => getLangAndKey(p.id).lang === 'es');
+    return pages.map((page) => ({
+        params: { id: getLangAndKey(page.id).key },
+        props: { page }
+    }));
 }
 
 type Props = { page: CollectionEntry<'pages'> };

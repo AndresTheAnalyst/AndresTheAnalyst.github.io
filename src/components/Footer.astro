@@ -1,8 +1,15 @@
 ---
 import siteConfig from '../data/site-config';
+import { useTranslations } from '../i18n/ui';
+import { localizedPath, type Locale } from '../i18n/utils';
 
+const locale = (Astro.currentLocale ?? 'es') as Locale;
+const t = useTranslations(locale);
 const socialLinks = siteConfig.socialLinks || [];
-const navLinks = siteConfig.footerNavLinks || [];
+const navLinks = [
+    { text: t.nav.about, href: localizedPath('/about', locale) },
+    { text: t.nav.contact, href: localizedPath('/contact', locale) }
+];
 ---
 
 <footer class="w-full max-w-3xl mx-auto pt-12 pb-10 sm:pt-24 sm:pb-14">
@@ -40,7 +47,7 @@ const navLinks = siteConfig.footerNavLinks || [];
             )
         }
         <p class="text-sm">
-            &copy; {new Date().getFullYear()}&nbsp;<a class="hover:underline hover:underline-offset-2" href="/">{siteConfig.title}</a>. All rights reserved.
+            &copy; {new Date().getFullYear()}&nbsp;<a class="hover:underline hover:underline-offset-2" href={localizedPath('/', locale)}>{siteConfig.title}</a>. All rights reserved.
         </p>
     </div>
 </footer>

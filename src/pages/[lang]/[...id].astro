@@ -1,0 +1,28 @@
+---
+import { type CollectionEntry, getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TranslationNotice from '../../components/TranslationNotice.astro';
+import { entriesForLocale, getLangAndKey, type Locale } from '../../i18n/utils';
+
+export async function getStaticPaths() {
+    const all = await getCollection('pages');
+    const paths = [];
+    for (const lang of ['en', 'fr'] as Locale[]) {
+        for (const { entry, isFallback } of entriesForLocale(all, lang)) {
+            paths.push({ params: { lang, id: getLangAndKey(entry.id).key }, props: { page: entry, isFallback } });
+        }
+    }
+    return paths;
+}
+type Props = { page: CollectionEntry<'pages'>; isFallback: boolean };
+const { page, isFallback } = Astro.props;
+const { title, seo } = page.data;
+const { Content } = await render(page);
+---
+<BaseLayout title={seo?.title ?? title} description={seo?.description} image={seo?.image} showHeader={false}>
+    <article class="mb-16 sm:mb-24">
+        {isFallback && <TranslationNotice />}
+        <header class="mb-8"><h1 class="text-3xl leading-tight font-serif font-medium sm:text-5xl sm:leading-tight">{title}</h1></header>
+        <div class="max-w-none prose sm:prose-lg"><Content /></div>
+    </article>
+</BaseLayout>

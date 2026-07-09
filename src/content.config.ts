@@ -22,6 +22,7 @@ const blog = defineCollection({
         updatedDate: z.coerce.date().optional(),
         isFeatured: z.boolean().default(false),
         tags: z.array(z.string()).default([]),
+        translationKey: z.string().optional(),
         seo: seoSchema.optional()
     })
 });
@@ -30,6 +31,7 @@ const pages = defineCollection({
     loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/pages' }),
     schema: z.object({
         title: z.string(),
+        translationKey: z.string().optional(),
         seo: seoSchema.optional()
     })
 });
@@ -39,6 +41,7 @@ const projects = defineCollection({
     schema: z.object({
         title: z.string(),
         description: z.string().optional(),
+        translationKey: z.string().optional(),
         publishDate: z.coerce.date(),
         isFeatured: z.boolean().default(false),
         seo: seoSchema.optional()
