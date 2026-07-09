@@ -1,18 +1,23 @@
 ---
 import siteConfig from '../data/site-config';
+import { useTranslations } from '../i18n/ui';
+import { localizedPath, type Locale } from '../i18n/utils';
+
+const locale = (Astro.currentLocale ?? 'es') as Locale;
+const t = useTranslations(locale);
 ---
 
 <header class="w-full max-w-3xl mx-auto mb-12 sm:mb-16">
     {
         siteConfig.logo && siteConfig.logo?.src ? (
-            <a href="/">
+            <a href={localizedPath('/', locale)}>
                 <img src={siteConfig.logo.src} alt={siteConfig.logo.alt || ''} class="max-h-12" />
             </a>
         ) : (
-            <a class="font-serif text-2xl leading-tight font-medium text-theme-foreground sm:text-4xl" href="/">
+            <a class="font-serif text-2xl leading-tight font-medium text-theme-foreground sm:text-4xl" href={localizedPath('/', locale)}>
                 {siteConfig.title}
             </a>
         )
     }
-    {siteConfig.subtitle && <p class="text-sm leading-tight mt-1">{siteConfig.subtitle}</p>}
+    <p class="text-sm leading-tight mt-1">{t.subtitle}</p>
 </header>

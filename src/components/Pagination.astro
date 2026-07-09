@@ -2,18 +2,18 @@
 import ArrowLeft from '../icons/ArrowLeft.astro';
 import ArrowRight from '../icons/ArrowRight.astro';
 import IconButton from './IconButton.astro';
+import { useTranslations } from '../i18n/ui';
+import type { Locale } from '../i18n/utils';
 
 const { page, class: className } = Astro.props;
+const locale = (Astro.currentLocale ?? 'es') as Locale;
+const t = useTranslations(locale);
 ---
 
 <nav aria-label="Pagination" class:list={['px-12 py-2 relative text-center', className]}>
     {
         page.url.prev && (
-            <IconButton
-                class="absolute left-0 top-1/2 -translate-y-1/2"
-                href={page.url.prev}
-                aria-label={`Go to page ${page.currentPage - 1} of ${page.lastPage}`}
-            >
+            <IconButton class="absolute left-0 top-1/2 -translate-y-1/2" href={page.url.prev} aria-label={t.prev}>
                 <ArrowLeft class="w-5 h-5 fill-current" />
             </IconButton>
         )
@@ -21,11 +21,7 @@ const { page, class: className } = Astro.props;
     <span class="text-sm" aria-current="page">Page {page.currentPage} of {page.lastPage}</span>
     {
         page.url.next && (
-            <IconButton
-                class="absolute right-0 top-1/2 -translate-y-1/2"
-                href={page.url.next}
-                aria-label={`Go to page ${page.currentPage + 1} of ${page.lastPage}`}
-            >
+            <IconButton class="absolute right-0 top-1/2 -translate-y-1/2" href={page.url.next} aria-label={t.next}>
                 <ArrowRight class="w-5 h-5 fill-current" />
             </IconButton>
         )
