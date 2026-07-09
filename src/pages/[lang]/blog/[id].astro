@@ -8,7 +8,8 @@ import Subscribe from '../../../components/Subscribe.astro';
 import TranslationNotice from '../../../components/TranslationNotice.astro';
 import { sortItemsByDateDesc } from '../../../utils/data-utils';
 import { slugify } from '../../../utils/common-utils';
-import { entriesForLocale, pickForLocale, getLangAndKey, localizedPath, type Locale } from '../../../i18n/utils';
+import { entriesForLocale, getLangAndKey, type Locale } from '../../../i18n/utils';
+import { useTranslations } from '../../../i18n/ui';
 
 export async function getStaticPaths() {
     const all = (await getCollection('blog')).sort(sortItemsByDateDesc);
@@ -35,6 +36,7 @@ const { href } = Astro.url;
 const { post, isFallback, prevPost, nextPost } = Astro.props;
 const { title, publishDate, updatedDate, excerpt, tags = [], seo } = post.data;
 const { Content } = await render(post);
+const t = useTranslations((Astro.currentLocale ?? 'es') as Locale);
 ---
 <BaseLayout title={seo?.title ?? title} description={seo?.description ?? excerpt} image={seo?.image} pageType="article" showHeader={false}>
     <article class="mb-16 sm:mb-24">
@@ -50,14 +52,37 @@ const { Content } = await render(post);
                     {tags.map((tag) => (<a class="text-main hover:underline" href={`/tags/${slugify(tag)}`}>#{tag}</a>))}
                 </div>
             )}
-            <Button class="copy-url-button" aria-label="Copy link" data-url={href}>Share</Button>
+            <Button class="copy-url-button" aria-label="Copy link" data-url={href}>{t.share}</Button>
         </div>
     </article>
     {(prevPost || nextPost) && (
         <div class="my-16 sm:my-24">
+            <h2 class="mb-12 text-xl font-serif italic sm:mb-16 sm:text-2xl">{t.readNext}</h2>
             {nextPost && <PostPreview post={nextPost} class="mb-10 sm:mb-12" headingLevel="h3" />}
             {prevPost && <PostPreview post={prevPost} class="mb-10 sm:mb-12" headingLevel="h3" />}
         </div>
     )}
     <Subscribe class="my-16 sm:my-24" />
 </BaseLayout>
+
+<script>
+    document.addEventListener('astro:page-load', () => {
+        const copyUrlButton = document.querySelector('.copy-url-button') as HTMLButtonElement;
+        copyUrlButton?.addEventListener('click', async () => {
+            await copyUrl(copyUrlButton);
+        });
+
+        async function copyUrl(button: HTMLButtonElement) {
+            let url = button.getAttribute('data-url') || '';
+            let label = button.innerText;
+
+            await navigator.clipboard.writeText(url);
+
+            button.innerText = 'Copied';
+
+            setTimeout(() => {
+                button.innerText = label;
+            }, 2500);
+        }
+    });
+</script>
