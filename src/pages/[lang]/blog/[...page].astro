@@ -1,0 +1,33 @@
+---
+import type { Page } from 'astro';
+import { type CollectionEntry, getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Pagination from '../../../components/Pagination.astro';
+import PostPreview from '../../../components/PostPreview.astro';
+import Subscribe from '../../../components/Subscribe.astro';
+import siteConfig from '../../../data/site-config';
+import { sortItemsByDateDesc } from '../../../utils/data-utils';
+import { entriesForLocale, type Locale } from '../../../i18n/utils';
+import { useTranslations } from '../../../i18n/ui';
+
+export async function getStaticPaths({ paginate }: { paginate: any }) {
+    const all = (await getCollection('blog')).sort(sortItemsByDateDesc);
+    const result: any[] = [];
+    for (const lang of ['en', 'fr'] as Locale[]) {
+        const posts = entriesForLocale(all, lang).map((x) => x.entry);
+        result.push(...paginate(posts, { params: { lang }, pageSize: siteConfig.postsPerPage || 4 }));
+    }
+    return result;
+}
+
+type Props = { page: Page<CollectionEntry<'blog'>> };
+const { page } = Astro.props;
+const locale = (Astro.currentLocale ?? 'es') as Locale;
+const t = useTranslations(locale);
+---
+<BaseLayout title={t.blogArchiveTitle} description={siteConfig.description} image={{ src: '/port.jpg', alt: 'Andrés Estrada' }} showHeader={false}>
+    <h1 class="mb-12 text-2xl leading-tight font-serif italic sm:mb-16 sm:text-4xl">{t.blogArchiveTitle}</h1>
+    {page.data.map((post) => <PostPreview post={post} class="mb-10 sm:mb-12" />)}
+    <Pagination page={page} class="my-16 sm:my-24" />
+    <Subscribe class="my-16 sm:my-24" />
+</BaseLayout>
