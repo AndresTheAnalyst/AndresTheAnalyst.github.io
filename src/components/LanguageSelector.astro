@@ -1,0 +1,24 @@
+---
+import { LOCALES, DEFAULT_LOCALE, localizedPath, isLocale, type Locale } from '../i18n/utils';
+import { useTranslations } from '../i18n/ui';
+
+const current = (Astro.currentLocale ?? DEFAULT_LOCALE) as Locale;
+const t = useTranslations(current);
+
+let path = Astro.url.pathname;
+const seg = path.split('/').filter(Boolean);
+if (seg.length && isLocale(seg[0])) {
+    path = '/' + seg.slice(1).join('/');
+}
+if (!path.startsWith('/')) path = '/' + path;
+---
+<div class="flex items-center gap-1 text-xs font-medium" role="group" aria-label="Language">
+    {LOCALES.map((loc) => (
+        <a
+            href={localizedPath(path, loc)}
+            hreflang={loc}
+            aria-current={loc === current ? 'true' : undefined}
+            class:list={['px-1 hover:underline', { 'underline underline-offset-2': loc === current }]}
+        >{t.localeName[loc]}</a>
+    ))}
+</div>
