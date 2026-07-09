@@ -3,6 +3,7 @@ import interWoff2 from '@fontsource-variable/inter/files/inter-latin-wght-normal
 import newsreaderWoff2 from '@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2?url';
 import siteConfig from '../data/site-config';
 import '../styles/global.css';
+import { LOCALES, localizedPath, isLocale } from '../i18n/utils';
 
 export type Props = {
     title?: string;
@@ -20,6 +21,12 @@ const resolvedImage = image?.src
       }
     : undefined;
 const canonicalURL = new URL(Astro.request.url, Astro.site);
+
+let basePath = new URL(Astro.request.url, Astro.site).pathname;
+const _seg = basePath.split('/').filter(Boolean);
+if (_seg.length && isLocale(_seg[0])) basePath = '/' + _seg.slice(1).join('/');
+if (!basePath.startsWith('/')) basePath = '/' + basePath;
+const alternates = LOCALES.map((loc) => ({ loc, href: new URL(localizedPath(basePath, loc), Astro.site).toString() }));
 
 /**
  * Enforce some standard canonical URL formatting across the site.
@@ -53,6 +60,8 @@ function formatCanonicalURL(url: string | URL) {
 
 <!-- Page Metadata -->
 <link rel="canonical" href={formatCanonicalURL(canonicalURL)} />
+{alternates.map((a) => <link rel="alternate" hreflang={a.loc} href={a.href} />)}
+<link rel="alternate" hreflang="x-default" href={new URL(basePath, Astro.site).toString()} />
 <meta name="description" content={description} />
 
 <!-- Open Graph / Facebook -->
