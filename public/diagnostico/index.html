@@ -87,6 +87,14 @@
   .bar.r .col{background:var(--red)} .bar.a .col{background:var(--amber)} .bar.g .col{background:var(--green)}
   .bar.r .top{color:var(--red)} .bar.a .top{color:var(--amber)} .bar.g .top{color:var(--green)}
   .bar.gray .col{background:#b9c2bc} .bar.gray .top{color:var(--soft)}
+  /* barra de COSTO: color neutro a proposito — la altura ya dice el costo,
+     el margen va aparte en su pastilla para que no se lean como una sola cosa */
+  .bar.cost .col{background:#8fa0ad} .bar.cost .top{color:var(--ink)}
+  .bar .aves{font-size:10px; color:var(--faint); margin-top:3px; letter-spacing:.1px}
+  .bar .chip{font-size:10.5px; font-weight:700; margin-top:5px; padding:2px 7px; border-radius:999px; white-space:nowrap}
+  .chip.r{background:var(--red-bg); color:var(--red)}
+  .chip.a{background:var(--amber-bg); color:var(--amber)}
+  .chip.g{background:var(--green-bg); color:var(--green)}
   .duo{display:flex; gap:26px; align-items:flex-end; justify-content:center; margin-top:4px}
   .duo .bar{flex:none; width:95px}
 
@@ -132,7 +140,7 @@
       <div><b>Preparado para</b>Granja avícola de postura</div>
       <div><b>Por</b>De productor A productor · Andrés</div>
       <div><b>Base</b>Tus propios registros de producción</div>
-      <div><b>Fecha</b>Junio 2026</div>
+      <div><b>Fecha</b>Agosto 2026</div>
     </div>
   </header>
 
@@ -214,20 +222,20 @@
     <div class="find">
       <div class="ttl"><span class="num">3</span> El lote chico te sale caro</div>
       <div class="rows">
-        <div class="row"><span class="lab">El dato</span><span class="val">Un lote de ~1.500 aves cargó <b>$104 de mano de obra por huevo</b>; los lotes de ~2.800 aves, solo $36–47. Costo total: $436/huevo el chico vs $224–323 los grandes.</span></div>
+        <div class="row"><span class="lab">El dato</span><span class="val">Un lote de ~1.500 aves cargó <b>$84 de mano de obra por huevo</b>; los de ~2.800–3.000 aves, entre $22 y $46. Costo total: <b>$408/huevo el chico</b> vs $224–323 los grandes.</span></div>
         <div class="row"><span class="lab">Qué significa</span><span class="val">Los costos fijos (sueldos, servicios) se reparten entre menos huevos → cada huevo carga más. Es pura matemática de escala.</span></div>
         <div class="row dec"><span class="lab">La decisión</span><span class="val">No dejar caer el flock; planear el solape de lotes para que la granja nunca quede a media máquina.</span></div>
       </div>
       <div class="chart">
         <div class="bars">
-          <div class="bar r"><span class="top">$224</span><div class="col" style="height:42px"></div><span class="lbl">G1<br>🔴 −$37</span></div>
-          <div class="bar a"><span class="top">$233</span><div class="col" style="height:44px"></div><span class="lbl">G2<br>🟡 +$9</span></div>
-          <div class="bar a"><span class="top">$259</span><div class="col" style="height:49px"></div><span class="lbl">G3<br>🟡 +$19</span></div>
-          <div class="bar a"><span class="top">$268</span><div class="col" style="height:50px"></div><span class="lbl">G4<br>🟡 +$11</span></div>
-          <div class="bar g"><span class="top">$323</span><div class="col" style="height:61px"></div><span class="lbl">G5<br>🟢 +$38</span></div>
-          <div class="bar g"><span class="top">$436</span><div class="col" style="height:82px"></div><span class="lbl">G6<br>🟢 +$37</span></div>
+          <div class="bar cost"><span class="top">$224</span><div class="col" style="height:42px"></div><span class="lbl">G1</span><span class="aves">2.899 aves</span><span class="chip r">−$37</span></div>
+          <div class="bar cost"><span class="top">$233</span><div class="col" style="height:44px"></div><span class="lbl">G2</span><span class="aves">3.010 aves</span><span class="chip a">+$9</span></div>
+          <div class="bar cost"><span class="top">$232</span><div class="col" style="height:44px"></div><span class="lbl">G3</span><span class="aves">2.999 aves</span><span class="chip g">+$46</span></div>
+          <div class="bar cost"><span class="top">$234</span><div class="col" style="height:44px"></div><span class="lbl">G4</span><span class="aves">2.751 aves</span><span class="chip g">+$44</span></div>
+          <div class="bar cost"><span class="top">$323</span><div class="col" style="height:61px"></div><span class="lbl">G5</span><span class="aves">2.823 aves</span><span class="chip g">+$38</span></div>
+          <div class="bar cost"><span class="top">$408</span><div class="col" style="height:77px"></div><span class="lbl">G6</span><span class="aves">1.502 aves</span><span class="chip g">+$65</span></div>
         </div>
-        <div class="cap"><b>Altura = costo por huevo · color = margen</b> (🔴 pierde · 🟡 al filo · 🟢 gana). Ojo al matiz: <b>G6 es el más caro de producir</b> (lote chico), pero clasificando bien <b>todavía deja margen</b> — caro no es lo mismo que malo.</div>
+        <div class="cap"><b>La barra es el costo por huevo. La pastilla de abajo es el margen</b> — son dos cosas distintas, no las leas juntas. Mirá el ancho del flock: <b>G6 corrió con 1.502 aves y es el más caro de producir</b> ($408), porque el sueldo y los servicios se reparten entre menos huevos. Que igual haya dejado buen margen es harina de otro costal: vendió en 2022, con el huevo caro. <b>Caro de producir no es lo mismo que malo para el bolsillo.</b></div>
       </div>
     </div>
 
