@@ -18,7 +18,7 @@ Combien coûte la production d'un œuf ? Ça a l'air d'une question simple. J'ai
 
 ## Le point de départ
 
-Entre 2016 et 2023, dans les poulaillers de ma ferme — Las Marías, entre Caldas et Antioquia, l'exploitation **Huevos Sinifana SAS** — sont passés **6 lots de poules pondeuses**, que j'ai appelés G1 à G6. À eux tous, ils ont produit **5,3 millions d'œufs**.
+Entre 2016 et 2023, dans les poulaillers de ma ferme — Las Marías, à Caldas–Antioquia, l'exploitation **Huevos Sinifana SAS** — sont passés **6 lots de poules pondeuses**, que j'ai appelés G1 à G6. À eux tous, ils ont produit **5,3 millions d'œufs**.
 
 De ces années-là, il me restait des relevés de production, des factures d'aliment, des coûts de toutes sortes. Quand j'ai décidé de construire mon portfolio d'analyste de données, le choix a été évident : plutôt que de m'entraîner sur un jeu de données générique trouvé sur internet, j'allais analyser ma propre entreprise. La question qui a guidé tout le projet était une question que je n'arrivais jamais à calculer complètement dans le quotidien de la ferme : **quel lot a rapporté de l'argent, et pourquoi ?**
 

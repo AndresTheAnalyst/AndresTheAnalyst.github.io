@@ -18,7 +18,7 @@ A few years ago my day started before sunrise, checking henhouses on a farm in t
 
 ## Nine years counting eggs
 
-I'm a zootechnician, specialized in poultry farming and nutrition. I spent over nine years working with laying hens in Colombia, and for a good part of that time I did it as the owner of my own operation: **Huevos Sinifana SAS**, on the Las Marías farm, between Caldas and Antioquia.
+I'm a zootechnician, specialized in poultry farming and nutrition. I spent over nine years working with laying hens in Colombia, and for a good part of that time I did it as the owner of my own operation: **Huevos Sinifana SAS**, on the Las Marías farm, in Caldas–Antioquia.
 
 Being a poultry producer is a numbers trade, even if nobody calls it that. Every day I logged how many eggs each flock laid, how much feed each bird ate, how much mortality there was, what the market price of eggs was doing. Lay rate, grams per bird per day, cost per egg... I was already a data analyst. Only my "dashboard" was a notebook, then an Excel sheet, and my office smelled like feed.
 
@@ -32,7 +32,7 @@ The problem was my tools fell short. That's where the curiosity for real data an
 
 In 2026 I made a big decision: to move to France, to Haute-Savoie, near the Alps. A new country, a new language, a new life.
 
-And here's the honest part, because this blog isn't smoke and mirrors: **I'm in transition**. I work seasonal jobs in hospitality while I build my data portfolio and learn French. I'm not ashamed to say it — quite the opposite: I think real career transitions look a lot more like this than the polished stories on LinkedIn.
+And here's the honest part, because this blog isn't smoke and mirrors: **I'm in transition**. I work seasonal jobs in hotels while I build my data portfolio and learn French. I'm not ashamed to say it — quite the opposite: I think real career transitions look a lot more like this than the polished stories on LinkedIn.
 
 ## What I bring with me
 

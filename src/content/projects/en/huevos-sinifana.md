@@ -18,7 +18,7 @@ I took 8 years of records (2016–2023) from my own laying hen farm in Colombia 
 
 **The context**
 
-For years I owned and operated **Huevos Sinifana SAS**, on the Las Marías farm (on the border of Caldas and Antioquia, Colombia). **6 flocks of laying hens (G1 to G6)** passed through its henhouses, producing the **5.3 million eggs** I analyzed in this project. This isn't a Kaggle dataset: it's my own production, feed, and cost records, with all the mess that real-world farm data comes with.
+For years I owned and operated **Huevos Sinifana SAS**, on the Las Marías farm (Caldas–Antioquia, Colombia). **6 flocks of laying hens (G1 to G6)** passed through its henhouses, producing the **5.3 million eggs** I analyzed in this project. This isn't a Kaggle dataset: it's my own production, feed, and cost records, with all the mess that real-world farm data comes with.
 
 **The question**
 

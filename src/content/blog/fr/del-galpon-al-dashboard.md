@@ -18,7 +18,7 @@ Il y a quelques années, ma journée commençait avant le lever du soleil, à in
 
 ## Neuf ans à compter des œufs
 
-Je suis zootechnicien, spécialisé en aviculture et en nutrition. J'ai passé plus de neuf ans à travailler avec des poules pondeuses en Colombie, et pendant une bonne partie de ce temps, j'étais propriétaire de ma propre exploitation : **Huevos Sinifana SAS**, sur la ferme Las Marías, entre Caldas et Antioquia.
+Je suis zootechnicien, spécialisé en aviculture et en nutrition. J'ai passé plus de neuf ans à travailler avec des poules pondeuses en Colombie, et pendant une bonne partie de ce temps, j'étais propriétaire de ma propre exploitation : **Huevos Sinifana SAS**, sur la ferme Las Marías, à Caldas–Antioquia.
 
 Être producteur avicole, c'est un métier de chiffres, même si personne ne l'appelle comme ça. Chaque jour, je notais combien d'œufs chaque lot avait pondus, combien d'aliment chaque poule avait consommé, quel était le taux de mortalité, où en était le prix de l'œuf sur le marché. Taux de ponte, grammes par poule par jour, coût par œuf... j'étais déjà analyste de données. Sauf que mon « tableau de bord » était un cahier, puis un fichier Excel, et que mon bureau sentait l'aliment concentré.
 
@@ -32,7 +32,7 @@ Le problème, c'est que mes outils atteignaient vite leurs limites. C'est là qu
 
 En 2026, j'ai pris une grande décision : émigrer en France, en Haute-Savoie, près des Alpes. Un nouveau pays, une nouvelle langue, une nouvelle vie.
 
-Et voici la partie honnête, parce que ce blog n'est pas fait de fumée : **je suis en transition**. Je travaille par saisons dans l'hôtellerie-restauration pendant que je construis mon portfolio de données et que j'apprends le français. Je ne suis pas gêné de le dire, bien au contraire : je crois que les vraies transitions de carrière ressemblent beaucoup plus à ça qu'aux histoires parfaites de LinkedIn.
+Et voici la partie honnête, parce que ce blog n'est pas fait de fumée : **je suis en transition**. Je travaille par saisons dans l'hôtellerie pendant que je construis mon portfolio de données et que j'apprends le français. Je ne suis pas gêné de le dire, bien au contraire : je crois que les vraies transitions de carrière ressemblent beaucoup plus à ça qu'aux histoires parfaites de LinkedIn.
 
 ## Ce que j'apporte avec moi
 

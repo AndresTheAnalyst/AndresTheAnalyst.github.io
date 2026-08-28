@@ -18,7 +18,7 @@ Tomé 8 años de registros (2016–2023) de mi propia granja de gallina ponedora
 
 **El contexto**
 
-Durante años fui dueño y operador de **Huevos Sinifana SAS**, en la granja Las Marías (límites de Caldas y Antioquia, Colombia). Por sus galpones pasaron **6 lotes de gallina ponedora (G1 a G6)** que produjeron los **5,3 millones de huevos** que analicé en este proyecto. No es un dataset de Kaggle: son mis propios registros de producción, alimento y costos, con todo lo bonito y lo sucio que tienen los datos reales del campo.
+Durante años fui dueño y operador de **Huevos Sinifana SAS**, en la granja Las Marías (Caldas–Antioquia, Colombia). Por sus galpones pasaron **6 lotes de gallina ponedora (G1 a G6)** que produjeron los **5,3 millones de huevos** que analicé en este proyecto. No es un dataset de Kaggle: son mis propios registros de producción, alimento y costos, con todo lo bonito y lo sucio que tienen los datos reales del campo.
 
 **La pregunta**
 

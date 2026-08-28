@@ -18,7 +18,7 @@ seo:
 
 ## El punto de partida
 
-Entre 2016 y 2023, por los galpones de mi granja —Las Marías, entre Caldas y Antioquia, la operación de **Huevos Sinifana SAS**— pasaron **6 lotes de gallina ponedora**, que llamé G1 a G6. Entre todos produjeron **5,3 millones de huevos**.
+Entre 2016 y 2023, por los galpones de mi granja —Las Marías, en Caldas–Antioquia, la operación de **Huevos Sinifana SAS**— pasaron **6 lotes de gallina ponedora**, que llamé G1 a G6. Entre todos produjeron **5,3 millones de huevos**.
 
 De esos años me quedaron registros de producción, facturas de alimento, costos de todo tipo. Cuando decidí construir mi portafolio como analista de datos, la elección fue obvia: en vez de practicar con un dataset genérico de internet, iba a analizar mi propio negocio. La pregunta que guio todo el proyecto fue una que en el día a día de la granja nunca alcanzaba a calcular completa: **¿qué lote dejó plata y por qué?**
 

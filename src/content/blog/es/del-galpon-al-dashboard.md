@@ -18,7 +18,7 @@ Hace unos años mi día empezaba antes del amanecer, revisando galpones en una g
 
 ## Nueve años contando huevos
 
-Soy zootecnista, especializado en avicultura y nutrición. Pasé más de nueve años trabajando con gallinas ponedoras en Colombia, y buena parte de ese tiempo lo hice como dueño de mi propia operación: **Huevos Sinifana SAS**, en la granja Las Marías, entre Caldas y Antioquia.
+Soy zootecnista, especializado en avicultura y nutrición. Pasé más de nueve años trabajando con gallinas ponedoras en Colombia, y buena parte de ese tiempo lo hice como dueño de mi propia operación: **Huevos Sinifana SAS**, en la granja Las Marías, en Caldas–Antioquia.
 
 Ser productor avícola es un oficio de números, aunque nadie lo llame así. Todos los días registraba cuántos huevos puso cada lote, cuánto alimento consumió cada ave, cuánta mortalidad hubo, a cómo estaba el precio del huevo en el mercado. Porcentaje de postura, gramos por ave por día, costo por huevo... yo ya era analista de datos. Solo que mi "dashboard" era un cuaderno, después un Excel, y mi oficina olía a concentrado.
 
@@ -32,7 +32,7 @@ El problema era que mis herramientas se quedaban cortas. Ahí empezó la curiosi
 
 En 2026 tomé una decisión grande: emigrar a Francia, a la Haute-Savoie, cerca de los Alpes. Un país nuevo, un idioma nuevo, una vida nueva.
 
-Y acá viene la parte honesta, porque este blog no es de humo: **estoy en transición**. Trabajo temporadas en hostelería mientras construyo mi portafolio de datos y aprendo francés. No me avergüenza contarlo, al contrario: creo que las transiciones de carrera reales se parecen más a esto que a las historias perfectas de LinkedIn.
+Y acá viene la parte honesta, porque este blog no es de humo: **estoy en transición**. Trabajo temporadas en hotelería mientras construyo mi portafolio de datos y aprendo francés. No me avergüenza contarlo, al contrario: creo que las transiciones de carrera reales se parecen más a esto que a las historias perfectas de LinkedIn.
 
 ## Lo que traigo conmigo
 

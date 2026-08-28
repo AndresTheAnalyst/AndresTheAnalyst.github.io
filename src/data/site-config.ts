@@ -83,8 +83,8 @@ const siteConfig: SiteConfig = {
         }
     ],
     hero: {
-        title: '¡Hola! Bienvenido a mi espacio, donde comparto lo que aprendo y lo que construyo.',
-        text: "Soy **Andrés**, analista de datos y zootecnista especializado en avicultura y nutrición. Pasé más de 9 años trabajando en el campo y hoy aplico todo ese conocimiento para analizar datos de empresas del sector agropecuario. Mi enfoque combina curiosidad, experiencia práctica y hallazgos accionables, para ayudar a tomar decisiones más inteligentes basadas en datos. Me apasionan el análisis bien hecho, los patrones con significado y usar los datos para resolver problemas reales. Puedes ver algunos de mis proyectos en <a href='https://github.com/AndresTheAnalyst?tab=repositories'>GitHub</a>.",
+        title: 'Vendí 5,3 millones de huevos antes de saber cuál lote me estaba dando pérdida.',
+        text: "Soy **Andrés**, zootecnista. Siete de mis nueve años en avicultura los pasé del otro lado: dueño de la granja, seis lotes de ponedoras en Caldas–Antioquia. Cuando por fin senté los números, el lote G1 perdía 37 pesos por huevo. Nadie me lo dijo. Lo encontré yo, tarde. Me formé en TripleTen. Trabajo en hotelería en Francia y el único negocio cuyos datos he analizado es el mío. Estoy en búsqueda del segundo. [El tablero](https://huevos-sinifana-data-story.streamlit.app/), [el código](https://github.com/AndresTheAnalyst?tab=repositories).",
         image: {
             src: '/port.jpg',
             alt: 'Andrés sonriendo con una taza de café en la mano'

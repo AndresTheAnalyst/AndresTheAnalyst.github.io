@@ -18,7 +18,7 @@ How much does it cost to produce an egg? Sounds like a simple question. I produc
 
 ## The starting point
 
-Between 2016 and 2023, **6 flocks of laying hens** passed through the henhouses of my farm — Las Marías, between Caldas and Antioquia, the operation known as **Huevos Sinifana SAS** — which I called G1 through G6. Together they produced **5.3 million eggs**.
+Between 2016 and 2023, **6 flocks of laying hens** passed through the henhouses of my farm — Las Marías, in Caldas–Antioquia, the operation known as **Huevos Sinifana SAS** — which I called G1 through G6. Together they produced **5.3 million eggs**.
 
 From those years I still had production records, feed invoices, costs of every kind. When I decided to build my data analyst portfolio, the choice was obvious: instead of practicing on some generic dataset from the internet, I was going to analyze my own business. The question that guided the whole project was one I could never fully calculate in the day-to-day of the farm: **which flock made money, and why?**
 

@@ -18,7 +18,7 @@ J'ai pris 8 années de relevés (2016-2023) de ma propre ferme de poules pondeus
 
 **Le contexte**
 
-Pendant des années, j'ai été propriétaire et exploitant de **Huevos Sinifana SAS**, sur la ferme Las Marías (à la frontière de Caldas et d'Antioquia, en Colombie). **6 lots de poules pondeuses (G1 à G6)** sont passés par ses poulaillers, produisant les **5,3 millions d'œufs** analysés dans ce projet. Ce n'est pas un jeu de données trouvé sur Kaggle : ce sont mes propres relevés de production, d'aliment et de coûts, avec tout ce que les données réelles du terrain comportent de brut et d'imparfait.
+Pendant des années, j'ai été propriétaire et exploitant de **Huevos Sinifana SAS**, sur la ferme Las Marías (Caldas–Antioquia, en Colombie). **6 lots de poules pondeuses (G1 à G6)** sont passés par ses poulaillers, produisant les **5,3 millions d'œufs** analysés dans ce projet. Ce n'est pas un jeu de données trouvé sur Kaggle : ce sont mes propres relevés de production, d'aliment et de coûts, avec tout ce que les données réelles du terrain comportent de brut et d'imparfait.
 
 **La question**
 
