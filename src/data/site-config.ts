@@ -41,7 +41,7 @@ export type SiteConfig = {
 const siteConfig: SiteConfig = {
     website: 'https://andrestheanalyst.github.io',
     title: 'AndresTheAnalyst',
-    subtitle: 'Soy Andrés: zootecnista convertido en analista de datos, curioso por cómo los datos pueden hacer la vida, el trabajo y el mundo un poco más inteligentes y sostenibles.',
+    subtitle: 'Datos, gallinas y una mudanza a Francia.',
     description: 'Blog personal de Andrés Estrada, zootecnista colombiano convertido en analista de datos. Escribo sobre datos, avicultura y mi cambio de carrera desde Francia.',
     image: {
         src: '/port.jpg',
@@ -91,7 +91,7 @@ const siteConfig: SiteConfig = {
         },
         actions: [
             {
-                text: 'Hablemos',
+                text: 'Escribime',
                 href: '/contact'
             }
         ]
