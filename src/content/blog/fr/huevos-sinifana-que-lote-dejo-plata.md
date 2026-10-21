@@ -32,7 +32,7 @@ J'ai reconstitué le coût et la marge **par œuf** pour chacun des 6 lots. Troi
 
 **2. Et l'aliment s'est envolé.** Le kilo d'aliment concentré est passé de **1 200 à 2 153 pesos colombiens** entre 2016 et 2023 : une hausse de **79 %**. Produire le même œuf est devenu bien plus cher, et le prix de vente n'a pas toujours suivi.
 
-**3. La différence entre perdre et gagner tient en quelques centimes.** La marge par œuf est allée de **−37 pesos pour G1** (oui, une perte : chaque œuf de ce lot coûtait plus cher à produire qu'il ne se vendait) à **+65 pesos pour G6**. Ça a l'air de chiffres dérisoires, mais multiplie-les par des centaines de milliers d'œufs et tu comprends pourquoi certaines fermes font faillite en faisant apparemment la même chose que celles qui prospèrent.
+**3. La différence entre perdre et gagner tient en quelques centimes.** La marge par œuf est allée de **−37 pesos pour G1** (une perte, oui, mais avec un astérisque : le prix de vente de ce lot est une estimation, j'y reviens plus bas) à **+65 pesos pour G6**. Ça a l'air de chiffres dérisoires, mais multiplie-les par des centaines de milliers d'œufs et tu comprends pourquoi certaines fermes font faillite en faisant apparemment la même chose que celles qui prospèrent.
 
 Et un enseignement transversal qui m'a marqué en tant que producteur : en croisant mes coûts avec les prix historiques du marché (SIPSA-DANE), j'ai vu que **le marché décide de la marge autant que la gestion**. Tu peux bien faire les choses dans le poulailler et quand même en souffrir si tu tombes sur un mauvais moment côté prix.
 
@@ -41,7 +41,7 @@ Et un enseignement transversal qui m'a marqué en tant que producteur : en crois
 Ce projet m'a autant appris sur l'analyse que sur l'aviculture :
 
 - **Les données réelles arrivent sales.** Huit ans de relevés, ça veut dire des formats qui changent, des trous, des chiffres notés à la va-vite un jour de coup de feu. Nettoyer et reconstituer cette histoire a représenté la moitié du projet, et c'est exactement le travail qu'aucun jeu de données d'entraînement ne t'enseigne.
-- **L'honnêteté fait partie de l'analyse.** Tous les coûts historiques n'avaient pas de facture derrière eux. Là où il a fallu estimer, je l'ai marqué explicitement comme *estimé* et je l'ai séparé de ce qui avait un justificatif documenté. Je préfère un chiffre honnête avec son étiquette qu'un joli chiffre sans origine.
+- **L'honnêteté fait partie de l'analyse.** Tous les coûts historiques n'avaient pas de facture derrière eux. Là où il a fallu estimer, je l'ai marqué explicitement comme *estimé* et je l'ai séparé de ce qui avait un justificatif documenté. Je préfère un chiffre honnête avec son étiquette qu'un joli chiffre sans origine. Je passe ces trous en revue un par un dans [Là où je ne sais pas](/fr/blog/donde-no-se/).
 - **Raconter l'histoire compte autant que la calculer.** Un résultat que personne ne comprend ne sert à rien. C'est pour ça que le résultat final n'est pas un notebook, mais une histoire interactive que n'importe qui peut parcourir.
 
 ## Vois-le de tes propres yeux

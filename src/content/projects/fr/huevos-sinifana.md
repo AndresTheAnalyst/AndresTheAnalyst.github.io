@@ -30,7 +30,7 @@ Vendre des œufs, ce n'est pas la même chose que gagner de l'argent en vendant 
 
 2. **Et l'aliment s'est envolé :** le prix de l'aliment a augmenté de **+79 %** entre 2016 et 2023, passant de **1 200 à 2 153 COP le kilo**.
 
-3. **La différence entre perdre et gagner tient en quelques centimes :** la marge par œuf est allée de **−37 COP pour G1** (une perte) à **+65 COP pour G6**. Avec des millions d'œufs, ces quelques pesos définissent l'entreprise.
+3. **La différence entre perdre et gagner tient en quelques centimes :** la marge par œuf est allée de **−37 COP pour G1** (une perte estimée : son prix de vente est une estimation) à **+65 COP pour G6**. Avec des millions d'œufs, ces quelques pesos définissent l'entreprise.
 
 4. **Le marché décide autant que la gestion :** en croisant les coûts avec les prix de vente (SIPSA-DANE), il est apparu clairement que le moment du marché pèse sur la marge autant que ce qui se passe dans le poulailler.
 
@@ -45,4 +45,4 @@ Python, pandas, Plotly et Streamlit.
 
 **Une note d'honnêteté**
 
-Une partie des coûts historiques a été reconstituée à partir de factures et de relevés ; là où il a fallu estimer, l'analyse le signale explicitement comme *estimé*. Je préfère un chiffre honnête avec son étiquette qu'un joli chiffre sans justificatif.
+Une partie des coûts historiques a été reconstituée à partir de factures et de relevés ; là où il a fallu estimer, l'analyse le signale explicitement comme *estimé*. Concrètement : les factures d'aliment commencent en mars 2020 (avant, un modèle maïs et soja avec un R² de 0,74), le prix de vente vient du prix de gros SIPSA-DANE multiplié par 0,89, et le prix de G1 est une estimation parce qu'il est antérieur à cette série : un seul mois a un prix réel. Je préfère un chiffre honnête avec son étiquette qu'un joli chiffre sans justificatif.

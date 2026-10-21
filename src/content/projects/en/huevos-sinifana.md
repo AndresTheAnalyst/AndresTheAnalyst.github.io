@@ -30,7 +30,7 @@ Selling eggs is not the same as making money selling eggs. The goal was to recon
 
 2. **And feed prices shot up:** feed prices rose **+79%** between 2016 and 2023, going from **1,200 to 2,153 COP per kilo**.
 
-3. **The difference between losing and winning fits in cents:** margin per egg ranged from **−37 COP in G1** (a loss) to **+65 COP in G6**. With millions of eggs, those few pesos define the business.
+3. **The difference between losing and winning fits in cents:** margin per egg ranged from **−37 COP in G1** (an estimated loss: its selling price is an estimate) to **+65 COP in G6**. With millions of eggs, those few pesos define the business.
 
 4. **The market decides as much as management does:** crossing costs with selling prices (SIPSA-DANE) made it clear that market timing weighs on margin just as heavily as what happens inside the henhouse.
 
@@ -45,4 +45,4 @@ Python, pandas, Plotly, and Streamlit.
 
 **A note on honesty**
 
-Some of the historical costs were reconstructed from invoices and records; where estimation was necessary, the analysis explicitly labels it as *estimated*. I'd rather have an honest number with its label than a pretty number with no backup.
+Some of the historical costs were reconstructed from invoices and records; where estimation was necessary, the analysis explicitly labels it as *estimated*. Specifically: feed invoices start in March 2020 (before that, a maize and soy model with an R² of 0.74), the selling price comes from the SIPSA-DANE wholesale price times 0.89, and G1's price is an estimate because it predates that series: only one month has a real price. I'd rather have an honest number with its label than a pretty number with no backup.

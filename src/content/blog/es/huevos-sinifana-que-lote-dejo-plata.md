@@ -32,7 +32,7 @@ Reconstruí el costo y el margen **por huevo** de cada uno de los 6 lotes. Tres 
 
 **2. Y el alimento se disparó.** El kilo de concentrado pasó de **$1.200 a $2.153 pesos colombianos** entre 2016 y 2023: una subida del **79%**. Producir el mismo huevo se volvió muchísimo más caro, y el precio de venta no siempre acompañó.
 
-**3. La diferencia entre perder y ganar cabe en centavos.** El margen por huevo fue desde **−$37 pesos en G1** (sí, pérdida: cada huevo de ese lote salía costando más de lo que se vendía) hasta **+$65 pesos en G6**. Parecen cifras ridículas, pero multiplícalas por cientos de miles de huevos y entiendes por qué hay granjas que quiebran haciendo aparentemente lo mismo que las que prosperan.
+**3. La diferencia entre perder y ganar cabe en centavos.** El margen por huevo fue desde **−$37 pesos en G1** (una pérdida, sí, pero con asterisco: el precio de venta de ese lote es una estimación, más abajo te cuento por qué) hasta **+$65 pesos en G6**. Parecen cifras ridículas, pero multiplícalas por cientos de miles de huevos y entiendes por qué hay granjas que quiebran haciendo aparentemente lo mismo que las que prosperan.
 
 Y un aprendizaje transversal que me removió como productor: al cruzar mis costos con los precios históricos del mercado (SIPSA-DANE), vi que **el mercado decide el margen tanto como el manejo**. Puedes hacer las cosas bien dentro del galpón y aun así sufrir si te toca vender en un mal momento de precios.
 
@@ -41,7 +41,7 @@ Y un aprendizaje transversal que me removió como productor: al cruzar mis costo
 Este proyecto me enseñó tanto de análisis como de avicultura:
 
 - **Los datos reales vienen sucios.** Ocho años de registros significan formatos que cambian, huecos, cifras anotadas de afán un día de mucho trabajo. Limpiar y reconstruir esa historia fue la mitad del proyecto, y es exactamente el trabajo que ningún dataset de práctica te enseña.
-- **La honestidad es parte del análisis.** No todos los costos históricos tenían factura. Donde tocó estimar, lo marqué explícitamente como *estimado* y lo separé de lo que sí tenía respaldo documental. Prefiero un número honesto con su etiqueta que un número bonito sin origen.
+- **La honestidad es parte del análisis.** No todos los costos históricos tenían factura. Donde tocó estimar, lo marqué explícitamente como *estimado* y lo separé de lo que sí tenía respaldo documental. Prefiero un número honesto con su etiqueta que un número bonito sin origen. Cuento esos huecos uno por uno en [Dónde no sé](/blog/donde-no-se/).
 - **Contar la historia importa tanto como calcularla.** Un hallazgo que no se entiende no sirve. Por eso el resultado final no es un notebook, es una historia interactiva que cualquier persona puede recorrer.
 
 ## Míralo con tus propios ojos

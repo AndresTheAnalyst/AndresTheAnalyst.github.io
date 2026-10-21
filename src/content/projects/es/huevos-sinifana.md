@@ -30,7 +30,7 @@ Vender huevos no es lo mismo que ganar plata vendiendo huevos. El objetivo fue r
 
 2. **Y el alimento se disparó:** el precio del concentrado subió **+79%** entre 2016 y 2023, pasando de **$1.200 a $2.153 COP por kilo**.
 
-3. **La diferencia entre perder y ganar cabe en centavos:** el margen por huevo fue desde **−$37 COP en G1** (pérdida) hasta **+$65 COP en G6**. Con millones de huevos, esos pesitos definen el negocio.
+3. **La diferencia entre perder y ganar cabe en centavos:** el margen por huevo fue desde **−$37 COP en G1** (pérdida estimada: su precio de venta es una estimación) hasta **+$65 COP en G6**. Con millones de huevos, esos pesitos definen el negocio.
 
 4. **El mercado decide tanto como el manejo:** al cruzar los costos con los precios de venta (SIPSA-DANE), quedó claro que el momento del mercado pesa tanto en el margen como lo que se hace dentro del galpón.
 
@@ -45,4 +45,4 @@ Python, pandas, Plotly y Streamlit.
 
 **Una nota de honestidad**
 
-Parte de los costos históricos se reconstruyeron a partir de facturas y registros; donde tocó estimar, el análisis lo marca explícitamente como *estimado*. Prefiero un número honesto con su etiqueta que un número bonito sin respaldo.
+Parte de los costos históricos se reconstruyeron a partir de facturas y registros; donde tocó estimar, el análisis lo marca explícitamente como *estimado*. En concreto: las facturas de alimento empiezan en marzo de 2020 (antes, modelo de maíz y soya con R² de 0,74), el precio de venta sale del mayorista de SIPSA-DANE por 0,89, y el precio de G1 es una estimación porque es anterior a esa serie: solo un mes tiene precio real. Prefiero un número honesto con su etiqueta que un número bonito sin respaldo.
